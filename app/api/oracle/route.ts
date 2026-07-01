@@ -13,9 +13,9 @@ export const runtime = "nodejs";
 // مدل اول از OPENROUTER_MODEL خوانده می‌شود؛ اگر شلوغ (۴۲۹) یا خطا بود،
 // خودکار سراغ مدل بعدی می‌رود تا بار کلاس پخش شود.
 const OPENROUTER_MODELS: string[] = [
-  process.env.OPENROUTER_MODEL || "google/gemma-4-31b-it:free",
-  "moonshotai/kimi-k2.6:free",
-  "google/gemma-4-26b-a4b-it:free",
+  process.env.OPENROUTER_MODEL || "qwen/qwen3-next-80b-a3b-instruct:free",
+  "meta-llama/llama-3.3-70b-instruct:free",
+  "openai/gpt-oss-120b:free",
 ].filter((m, i, a) => Boolean(m) && a.indexOf(m) === i);
 
 const SYSTEM_PROMPT =
